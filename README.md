@@ -61,6 +61,7 @@ sudo chown -R www-data: data
 
 - `bin/clean_data.sh [prizes.jsonl]` (default `samples/prizes.jsonl`) — deletes all plays and restores `data/prizes.jsonl`
 - `bin/get_file.sh [piva]` — shows the result of a partner's play
+- `bin/winners.sh [--csv]` — lists all the plays (date, VAT number, partner, email, prize), as a table or as CSV
 
 ## Images
 
